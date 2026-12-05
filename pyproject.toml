@@ -1,0 +1,9 @@
+[project]
+name="vasya-ai"
+version="1.0.0"
+dependencies=["flet>=0.24.0"]
+[tool.flet]
+org="com.vasya.ai"
+product="Василий ИИ"
+[tool.flet.android]
+permissions=["android.permission.INTERNET","android.permission.RECORD_AUDIO"]
